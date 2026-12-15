@@ -93,3 +93,9 @@ This document is the central product-ideas register. New ideas should be added h
 
 ## Current implementation status (honest baseline)
 The repository currently contains a static bilingual web prototype and planning documents. Backend migrations are drafts and have not been applied to a live database. Real authentication, live messaging, uploads, translation, calls, wallet, and money transfers are not currently available. Every feature must pass end-to-end tests before being marked complete.
+
+
+## Honesty and integrity charter
+The product and brand are governed by the [WASSAL Honesty & Integrity Charter](BRAND_AND_TRUST_CHARTER.md). Its principles require truthful feature claims, responsible handling of personal data, no hidden fees, privacy and financial safeguards, respect for users, and accountability for mistakes.
+
+The charter is a documented commitment, not evidence that every safeguard is already implemented. Technical controls must be developed, tested, and verified independently.
