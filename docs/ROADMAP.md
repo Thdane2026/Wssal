@@ -31,11 +31,26 @@ The repository contains a bilingual responsive web prototype, a web-app manifest
 - [ ] Secure image and file upload with size/type limits
 - [ ] Malware scanning strategy and retention controls
 
-### Phase 5 — Mobile and calls
+### Phase 5 — Written and voice translation
+- [ ] Written message translation with original text preserved
+- [ ] Arabic, English, and French as the first supported languages
+- [ ] Manual translation first; optional per-chat automatic translation
+- [ ] Voice translation pipeline: speech-to-text, translation, and optional text-to-speech playback
+- [ ] Show source and target languages and let users correct language selection
+- [ ] Obtain clear consent before sending message or audio content to any external translation provider
+- [ ] Document provider data handling, retention, regional availability, costs, and limitations
+- [ ] Add rate limits, error handling, and tests for mixed-language conversations
+
+### Phase 6 — Mobile and calls
 - [ ] Android packaging and device testing
 - [ ] Push notifications
 - [ ] Voice notes
 - [ ] Voice/video calls using a dedicated real-time media service
+
+### Future phase — Regulated financial services
+- [ ] Evaluate licensed payment providers by country and currency
+- [ ] Legal, KYC/AML, fraud, dispute, consumer-protection, and fee review
+- [ ] Do not hold customer funds or enable transfers until a compliant licensed-provider design is approved and tested
 
 ## Release gates
 A feature is not complete merely because its button or screen exists. It must work end-to-end, enforce authorization on the server, handle errors, and pass tests on supported devices.
