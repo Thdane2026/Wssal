@@ -34,3 +34,15 @@ Before provisioning a backend, compare current free-tier limits, supported regio
 - messages: conversation, sender, content type, body or private media reference, timestamps, delivery metadata.
 
 All tables containing user data require explicit row-level authorization policies and tests. The schema above is a planning model, not a deployed database.
+
+## Translation architecture (planned, not implemented)
+Written and voice translation are product requirements for a later phase; no translation provider is currently connected.
+
+- **Written messages:** preserve the original message as the canonical content. Request a translated rendition only when the user asks for it or enables automatic translation for that conversation. Clearly label translated text and allow users to reveal the original.
+- **Voice translation:** use a staged pipeline of speech recognition (speech-to-text), machine translation, and optional speech synthesis (text-to-speech). Show the recognized transcript and translated text before or alongside playback where practical.
+- **Language handling:** support explicit source/target language selection and carefully tested language detection. Initial product languages: Arabic, English, and French; expand only after quality testing.
+- **Privacy:** voice and message content may be sensitive. Obtain clear user consent before sending content to an external provider, disclose which provider processes it, its retention and data-use terms, and provide a non-translation path. Do not retain raw audio or transcripts longer than necessary.
+- **Reliability:** translations can be inaccurate, especially for dialects, names, medical/legal content, and noisy audio. Preserve access to the original and do not present machine translation as certified.
+- **Security and cost:** keep provider credentials server-side, enforce quotas/rate limits, monitor abuse and cost, and never expose private API keys in the client.
+
+These requirements are planning notes only. They do not mean translation is available in the current prototype.
