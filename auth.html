@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#176b58" />
+  <link rel="stylesheet" href="auth.css" />
+  <title>تسجيل الدخول | وصّال</title>
+</head>
+<body>
+  <main class="shell">
+    <a class="back" href="index.html">← العودة إلى وصّال</a>
+    <section class="panel">
+      <div class="mark">و</div>
+      <p class="kicker">WASSAL · وصّال</p>
+      <h1 id="heading">مرحباً بعودتك</h1>
+      <p class="intro" id="intro">سجّل الدخول للمتابعة إلى وصّال.</p>
+      <div class="tabs" role="group" aria-label="نوع الحساب">
+        <button class="tab active" id="loginTab" type="button">تسجيل الدخول</button>
+        <button class="tab" id="signupTab" type="button">إنشاء حساب</button>
+      </div>
+      <form id="authForm">
+        <label for="name" id="nameLabel" hidden>الاسم</label>
+        <input id="name" name="name" autocomplete="name" placeholder="الاسم الكامل" hidden />
+        <label for="email">البريد الإلكتروني</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required />
+        <label for="password">كلمة المرور</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="أدخل كلمة المرور" minlength="8" required />
+        <button class="submit" type="submit" id="submitButton">دخول</button>
+      </form>
+      <p class="feedback" id="feedback" role="status">هذه واجهة تجريبية؛ لم يتم ربط تسجيل الحسابات بخادم آمن بعد.</p>
+      <p class="foot">خصوصيتك وأمانك أولوية في وصّال.</p>
+    </section>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>
