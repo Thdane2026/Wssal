@@ -30,3 +30,13 @@ Status: planned tests; no Supabase project is connected and no migration has bee
 - Run automated tests with at least two users and inspect Supabase logs before considering any public beta.
 
 Passing this checklist is not implied by adding the migration. It must be executed against a real test project first.
+
+
+## Additional checks for migration 0002
+
+- Authenticated clients cannot directly INSERT into `conversations`; they must use the `create_conversation` RPC.
+- Authenticated clients cannot directly INSERT into `conversation_members`; invitations remain unavailable until a trusted flow is implemented.
+- `is_conversation_member` is executable by authenticated users only and returns membership status without triggering recursive RLS.
+- Verify both helper functions have a trusted owner that bypasses RLS, and that their fixed empty search path prevents object-shadowing.
+- Verify a failed membership insert rolls back the conversation insert, leaving no orphan conversation.
+- Verify invalid kinds, overlong titles, and unauthenticated calls fail without creating rows.
