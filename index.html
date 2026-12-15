@@ -4,33 +4,52 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#176b58" />
-  <meta name="description" content="وصّال — تواصل عالمي آمن وبسيط." />
+  <meta name="description" content="وصّال — منصة تواصل عالمية مستقلة." />
   <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="styles.css" />
   <title>وصّال | WASSAL</title>
 </head>
 <body>
-  <main class="app">
+  <main class="shell">
     <header class="topbar">
-      <div class="brand-mark">و</div>
-      <div><h1>وصّال</h1><p>WASSAL · تواصل يجمعنا</p></div>
+      <a class="brand" href="#" aria-label="WASSAL home"><span class="brand-mark">و</span><span><b>وصّال</b><small>WASSAL</small></span></a>
+      <nav><a href="#features" data-ar="المميزات" data-en="Features">المميزات</a><a href="#preview" data-ar="معاينة" data-en="Preview">معاينة</a></nav>
       <button id="languageToggle" class="language" type="button">English</button>
     </header>
-    <section class="welcome">
-      <span class="eyebrow" data-ar="منصة تواصل مستقلة" data-en="Independent messaging platform">منصة تواصل مستقلة</span>
-      <h2 data-ar="أهلاً بك في وصّال" data-en="Welcome to WASSAL">أهلاً بك في وصّال</h2>
-      <p data-ar="رسائلك ومجموعاتك ومكالماتك في مكان واحد." data-en="Your messages, groups and calls in one place.">رسائلك ومجموعاتك ومكالماتك في مكان واحد.</p>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow" data-ar="منصة تواصل مستقلة" data-en="Independent communication platform">منصة تواصل مستقلة</span>
+        <h1 data-ar="العالم أقرب،<br>مع وصّال." data-en="The world feels closer,<br>with WASSAL.">العالم أقرب،<br>مع وصّال.</h1>
+        <p data-ar="تواصل مع من يهمك عبر الرسائل والمجموعات ومشاركة الملفات. تجربة عربية وإنجليزية، بتصميم بسيط يضع الخصوصية في المقدمة." data-en="Connect with people who matter through messages, groups and file sharing. An Arabic and English experience with privacy at its core.">تواصل مع من يهمك عبر الرسائل والمجموعات ومشاركة الملفات. تجربة عربية وإنجليزية، بتصميم بسيط يضع الخصوصية في المقدمة.</p>
+        <a class="primary-btn" href="#preview" data-ar="استكشف معاينة وصّال" data-en="Explore the WASSAL preview">استكشف معاينة وصّال</a>
+        <p class="micro" data-ar="المشروع قيد التطوير — هذه نسخة واجهة تجريبية." data-en="In development — this is an interface prototype.">المشروع قيد التطوير — هذه نسخة واجهة تجريبية.</p>
+      </div>
+      <div class="phone" id="preview" aria-label="Chat interface preview">
+        <div class="phone-head"><span class="avatar">و</span><span><b data-ar="محادثات وصّال" data-en="WASSAL chats">محادثات وصّال</b><small data-ar="معاينة تجريبية" data-en="Demo preview">معاينة تجريبية</small></span><span class="online-dot"></span></div>
+        <div class="chat-body">
+          <div class="date-pill" data-ar="اليوم" data-en="Today">اليوم</div>
+          <div class="bubble received" data-ar="أهلاً بك في وصّال 👋" data-en="Welcome to WASSAL 👋">أهلاً بك في وصّال 👋</div>
+          <div class="bubble sent" data-ar="سعيدون بانضمامك إلى التجربة." data-en="We're glad you're exploring the experience.">سعيدون بانضمامك إلى التجربة.</div>
+          <div class="bubble received" data-ar="نعمل لنقرّب المسافات بين الناس." data-en="We're building a simpler way to bring people closer.">نعمل لنقرّب المسافات بين الناس.</div>
+        </div>
+        <div class="demo-input"><span data-ar="المراسلة غير مفعّلة في المعاينة" data-en="Messaging is not active in this preview">المراسلة غير مفعّلة في المعاينة</span><span>➤</span></div>
+        <div class="demo-label" data-ar="نموذج بصري فقط — لا تُرسل رسائل حقيقية" data-en="Visual mockup only — no real messages are sent">نموذج بصري فقط — لا تُرسل رسائل حقيقية</div>
+      </div>
     </section>
-    <section class="features" aria-label="Features">
-      <article class="feature"><span>✉</span><h3 data-ar="الرسائل" data-en="Messaging">الرسائل</h3><p data-ar="محادثات سهلة وسريعة" data-en="Simple, fast conversations">محادثات سهلة وسريعة</p></article>
-      <article class="feature"><span>☎</span><h3 data-ar="المكالمات" data-en="Voice & video">المكالمات</h3><p data-ar="صوت وصورة — قيد التطوير" data-en="Voice and video — in development">صوت وصورة — قيد التطوير</p></article>
-      <article class="feature"><span>◉</span><h3 data-ar="المجموعات" data-en="Groups">المجموعات</h3><p data-ar="تواصل مع من يهمك" data-en="Stay connected with your people">تواصل مع من يهمك</p></article>
+
+    <section class="features-section" id="features">
+      <div class="section-heading"><span class="eyebrow" data-ar="ما الذي نبنيه؟" data-en="What we're building">ما الذي نبنيه؟</span><h2 data-ar="كل وسائل التواصل في مكان واحد" data-en="Your ways to connect, in one place">كل وسائل التواصل في مكان واحد</h2></div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-icon">✉</span><h3 data-ar="رسائل فورية" data-en="Instant messaging">رسائل فورية</h3><p data-ar="محادثات خاصة سهلة وسريعة." data-en="Simple, fast private conversations.">محادثات خاصة سهلة وسريعة.</p></article>
+        <article class="feature"><span class="feature-icon">◉</span><h3 data-ar="مجموعات" data-en="Groups">مجموعات</h3><p data-ar="مساحات تجمع الأصدقاء والفرق." data-en="Spaces for friends and teams.">مساحات تجمع الأصدقاء والفرق.</p></article>
+        <article class="feature"><span class="feature-icon">↗</span><h3 data-ar="مشاركة الملفات" data-en="File sharing">مشاركة الملفات</h3><p data-ar="مشاركة الصور والملفات بسهولة." data-en="Share photos and files with ease.">مشاركة الصور والملفات بسهولة.</p></article>
+        <article class="feature"><span class="feature-icon">⌁</span><h3 data-ar="مكالمات صوتية ومرئية" data-en="Voice and video calls">مكالمات صوتية ومرئية</h3><p data-ar="ميزة ضمن خطة التطوير." data-en="Planned as part of the roadmap.">ميزة ضمن خطة التطوير.</p></article>
+      </div>
     </section>
-    <section class="notice">
-      <strong data-ar="نسخة تجريبية أولية" data-en="Early prototype">نسخة تجريبية أولية</strong>
-      <p data-ar="هذه واجهة تعريفية للمشروع فقط. تسجيل الحسابات وإرسال الرسائل والمكالمات الحقيقية تحتاج إلى خادم آمن وربط تقني قبل إطلاقها." data-en="This is an introductory interface only. Accounts, real messaging and calls require a secure backend before launch.">هذه واجهة تعريفية للمشروع فقط. تسجيل الحسابات وإرسال الرسائل والمكالمات الحقيقية تحتاج إلى خادم آمن وربط تقني قبل إطلاقها.</p>
-    </section>
-    <footer>WASSAL © 2026 · <span data-ar="قيد التطوير" data-en="In development">قيد التطوير</span></footer>
+
+    <section class="status"><span class="status-dot"></span><div><b data-ar="وصّال قيد التطوير" data-en="WASSAL is in development">وصّال قيد التطوير</b><p data-ar="الواجهة أصبحت جاهزة كنموذج أولي. تسجيل الحسابات والمراسلة الفعلية يحتاجان إلى خادم وقاعدة بيانات آمنين، وسيتم بناؤهما واختبارهما قبل الإطلاق." data-en="The interface is now an early prototype. Real accounts and messaging require a secure server and database, which must be built and tested before launch.">الواجهة أصبحت جاهزة كنموذج أولي. تسجيل الحسابات والمراسلة الفعلية يحتاجان إلى خادم وقاعدة بيانات آمنين، وسيتم بناؤهما واختبارهما قبل الإطلاق.</p></div></section>
+    <footer><span>WASSAL | وصّال</span><span data-ar="نبني تواصلاً يجمعنا." data-en="Building connections that bring us together.">نبني تواصلاً يجمعنا.</span><small>© 2026</small></footer>
   </main>
   <script src="app.js"></script>
 </body>
